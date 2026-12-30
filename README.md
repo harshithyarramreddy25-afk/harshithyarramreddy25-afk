@@ -4,7 +4,10 @@
 
 I turn raw data into clear, usable tools — from collecting and cleaning data to modelling it and presenting the results. My projects focus on the German job market, energy forecasting, semantic matching, retrieval-augmented generation and business intelligence.
 
+
+
 🌐 Portfolio: https://harshithyarramreddy25-afk.github.io
+
 
 ## Featured projects
 
@@ -56,6 +59,9 @@ Each project includes a `LEARNING.md` explaining how the code works and how to r
 - **Working with data sources:** REST APIs (Bundesagentur für Arbeit, SMARD/Bundesnetzagentur)
 
 ## Currently
+💼 LinkedIn: https://www.linkedin.com/in/harshith-chowdary-yarramreddy-19aa9a395/ — Werkstudent / intern (Data & AI), 20h/week, available immediately, open to relocate in Germany. English C1 · German B1.
+
+Honest scope: Power BI dashboards so far are from coursework; LLM work is proof-of-concept level. The projects  above are the level I can evidence with code, tests and documented limitations.
 
 - 🎓 MSc in Web and Data Science at the University of Koblenz, Germany
 - 🔭 Building practical data projects and learning by shipping them
